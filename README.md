@@ -74,11 +74,11 @@ Instalación
 
 Clonar el repositorio:
 
-git clone https://github.com/tu_usuario/nombre-del-repositorio.git
+git clone https://github.com/tu_usuario/nombre-del-repositorio](https://github.com/ikerorozco/Autoencoder-Reduccion-de-Dimensionalidad.git
 
 Entrar al proyecto:
 
-cd nombre-del-repositorio
+cd Autoencoder-Reduccion-de-Dimensionalidad
 
 Instalar dependencias:
 
